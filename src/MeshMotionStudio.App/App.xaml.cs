@@ -1,7 +1,7 @@
 using System.Windows;
 using Wpf.Ui.Appearance;
 
-namespace MotionStudio.App;
+namespace MeshMotionStudio.App;
 
 public partial class App : Application
 {

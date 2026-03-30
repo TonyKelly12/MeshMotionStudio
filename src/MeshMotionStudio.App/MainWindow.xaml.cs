@@ -1,7 +1,7 @@
 using System.Windows;
 using Wpf.Ui.Controls;
 
-namespace MotionStudio.App;
+namespace MeshMotionStudio.App;
 
 public partial class MainWindow : FluentWindow
 {
@@ -14,7 +14,7 @@ public partial class MainWindow : FluentWindow
     {
         MessageBox.Show(
             "BVH picker and pipeline wiring come next. Point Motion Library at ../motion-library and run tools from Python until this button calls PythonPipelineService.",
-            "MeshForge Motion Studio",
+            "MeshMotionStudio",
             MessageBoxButton.OK,
             MessageBoxImage.Information);
     }

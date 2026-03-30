@@ -1,4 +1,4 @@
-namespace MotionStudio.App.Services;
+namespace MeshMotionStudio.App.Services;
 
 /// <summary>
 /// Bridges the UI to the MeshForge <c>motion-library</c> Python package (BVH → retarget → .mot).

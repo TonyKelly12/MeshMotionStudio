@@ -7,15 +7,16 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <UseWPF>true</UseWPF>
     <ApplicationManifest>app.manifest</ApplicationManifest>
-    <RootNamespace>MotionStudio.App</RootNamespace>
-    <AssemblyName>MotionStudio</AssemblyName>
-    <Title>MeshForge Motion Studio</Title>
-    <Product>MeshForge Motion Studio</Product>
-    <Description>Desktop UI for mocap-to-animatronic motion library (C# + Python pipeline)</Description>
+    <RootNamespace>MeshMotionStudio.App</RootNamespace>
+    <AssemblyName>MeshMotionStudio</AssemblyName>
+    <Title>MeshMotionStudio</Title>
+    <Product>MeshMotionStudio</Product>
+    <Description>MeshForge desktop UI for mocap-to-animatronic motion library (C# + Python pipeline). Helix Classic 3D viewport.</Description>
   </PropertyGroup>
 
   <ItemGroup>
     <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.0" />
+    <PackageReference Include="HelixToolkit.Wpf" Version="3.1.2" />
     <PackageReference Include="Wpf.Ui" Version="4.0.0" />
   </ItemGroup>
 

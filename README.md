@@ -1,6 +1,6 @@
-# MeshForge Motion Studio
+# MeshMotionStudio
 
-C# **WPF** desktop shell (Windows) with [Wpf.Ui](https://github.com/lepoco/wpfui) for Fluent Design (dark theme, Mica). The **motion pipeline** (BVH → retarget → `.mot`) stays in **[`../motion-library`](../motion-library/)** (Python).
+C# **WPF** desktop shell (Windows) with [Wpf.Ui](https://github.com/lepoco/wpfui) for Fluent Design (dark theme, Mica) and **[Helix Classic](https://helix-toolkit.github.io/helix-toolkit/develop3/)** (`HelixToolkit.Wpf`) for the 3D viewport. The **motion pipeline** (BVH → retarget → `.mot`) stays in **[`../motion-library`](../motion-library/)** (Python).
 
 ## Requirements
 
@@ -10,25 +10,25 @@ C# **WPF** desktop shell (Windows) with [Wpf.Ui](https://github.com/lepoco/wpfui
 ## Build
 
 ```powershell
-cd MotionStudio
+cd MeshMotionStudio
 dotnet restore
-dotnet build MotionStudio.sln -c Release
+dotnet build MeshMotionStudio.sln -c Release
 ```
 
 Run the app:
 
 ```powershell
-dotnet run --project src/MotionStudio.App/MotionStudio.App.csproj
+dotnet run --project src/MeshMotionStudio.App/MeshMotionStudio.App.csproj
 ```
 
-Or open `MotionStudio.sln` in Visual Studio 2022.
+Or open `MeshMotionStudio.sln` in Visual Studio 2022.
 
 ## Layout
 
 | Path | Purpose |
 |------|---------|
-| `src/MotionStudio.App/` | WPF app (FluentWindow, future MVVM) |
-| `src/MotionStudio.App/Services/PythonPipelineService.cs` | Stub for calling `motion-library` Python (`tools/pipeline`, etc.) |
+| `src/MeshMotionStudio.App/` | WPF app (FluentWindow, Helix viewport, future MVVM) |
+| `src/MeshMotionStudio.App/Services/PythonPipelineService.cs` | Stub for calling `motion-library` Python (`tools/pipeline`, etc.) |
 
 ## Python backend
 
@@ -46,4 +46,4 @@ Point `PythonPipelineService.PythonExecutable` at the venv `python.exe` when you
 ## Notes
 
 - This project lives **next to** `motion-library/`, not inside it.
-- UI polish (skeleton preview, bone→actuator mapping) layers on top of this shell.
+- **HelixToolkit.Wpf.SharpDX** (DirectX 11) is the upgrade path when you need skinning, PBR, or heavier scenes.

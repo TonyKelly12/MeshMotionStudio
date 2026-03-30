@@ -1,7 +1,7 @@
 
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MotionStudio.App", "src\MotionStudio.App\MotionStudio.App.csproj", "{C4F8E2A1-9B3D-4E7F-8C6D-1A2B3C4D5E6F}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MeshMotionStudio.App", "src\MeshMotionStudio.App\MeshMotionStudio.App.csproj", "{C4F8E2A1-9B3D-4E7F-8C6D-1A2B3C4D5E6F}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
