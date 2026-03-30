@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <RootNamespace>MotionStudio.App</RootNamespace>
+    <AssemblyName>MotionStudio</AssemblyName>
+    <Title>MeshForge Motion Studio</Title>
+    <Product>MeshForge Motion Studio</Product>
+    <Description>Desktop UI for mocap-to-animatronic motion library (C# + Python pipeline)</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.0" />
+    <PackageReference Include="Wpf.Ui" Version="4.0.0" />
+  </ItemGroup>
+
+</Project>
